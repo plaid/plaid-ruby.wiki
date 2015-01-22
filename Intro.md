@@ -23,11 +23,11 @@ Last stable version: 0.1.6
 
 ## Usage Flow 
 
-1. [Installation](https://github.com/plaid/plaid-ruby/wiki/Instillation)
+1. [Install](https://github.com/plaid/plaid-ruby/wiki/Instillation)
 
-2. Configuration 
+2. Configure
 
-3. Authentication
+3. Authenticate
 
 
 
