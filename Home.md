@@ -27,6 +27,5 @@ Last stable version: 0.1.6
 
 2. [Configure](https://github.com/plaid/plaid-ruby/wiki/Configure)
 
-3. Authenticate
-
+3. [Authenticate](https://github.com/plaid/plaid-ruby/wiki/Authenticate)
 
