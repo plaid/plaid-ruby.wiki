@@ -16,6 +16,7 @@ Notes:
 + Removal of all 3'rd party libraries except rSpec
 +Wiki Addition
 +Read me re-write 
+
 ___
 
 Last stable version: 0.1.6 
