@@ -18,9 +18,13 @@ Various institutions require several rounds of authentication. These can be eith
 If the initial authentication requires MFA, the library will return 'Requires further authentication' under the Accounts and Transactions. You should then call the _mfa_authentication_ instance method.
 
 ```ruby
-    Definition: Plaid::User.mfa_authentication([mfa-response],[institution-code])
+    Definition: 
+      
+       Plaid::User.mfa_authentication([mfa-response],[institution-code])
+    
     Example)
-    mfa_user.mfa_authentication('tomato','bofa')
+       
+       mfa_user.mfa_authentication('tomato','bofa')
 ```
 
 The result will either return another 'Requires further authentication' string, raise an exception, or return the user with the payload requested from the API.
