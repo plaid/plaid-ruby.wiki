@@ -16,7 +16,9 @@ When a user is successfully authenticated you will receive a user object with fi
 
 Various institutions require several rounds of authentication. These can be either selection based, code based, or other. You can see which institutions require authentication at [Plaid.com/docs/#institutions](https://plaid.com/docs/#institutions) or by using the _get_institutions_ call built into this library.
 
-If the initial authentication requires MFA, the library will return 'Requires further authentication' under the Accounts and Transactions. You should then call the _mfa_authentication_ instance method.
+If the initial authentication requires MFA, the library will return 'Requires further authentication' to **Plaid::User.api_res**. 
+
+You should then call the _mfa_authentication_ instance method.
 
 ```ruby
     Definition: 
@@ -28,4 +30,4 @@ If the initial authentication requires MFA, the library will return 'Requires fu
        mfa_user.mfa_authentication('tomato','bofa')
 ```
 
-The result will either return another 'Requires further authentication' string, raise an exception, or return the user with the payload requested from the API.
+After running this method with the user credentials either an exception will be raised if the wrong password is entered, or **#User.api_res** will be updated with either 'Request further authentication' for more rounds of MFA, or 'success' and the user object will be loaded with the proper methods and parameters.
