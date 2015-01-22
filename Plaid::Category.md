@@ -11,3 +11,19 @@ Returns one category object
 ```
 
 Returns all categories defined by Plaid in an array of category objects
+
+## Category vars
+
+Category.type | String
+
+Returns the type of category
+___
+
+Category.hierarchy | Hash
+
+Returns the meta data for a category
+___
+
+Category.id | String
+
+Returns the id for a category defined by Plaid
