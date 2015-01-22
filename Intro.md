@@ -23,7 +23,7 @@ Last stable version: 0.1.6
 
 ## Usage Flow 
 
-1 Installation 
+1 [Installation](https://github.com/plaid/plaid-ruby/wiki/Instillation)
 
 2 Configuration 
 
