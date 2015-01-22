@@ -42,7 +42,7 @@ Plaid also provides access to their Categories and Institutions via API calls. U
 
 Learn more about categories at [Plaid::Category](https://github.com/plaid/plaid-ruby/wiki/Plaid::Category) and institutions at [Plaid::Institution](https://github.com/plaid/plaid-ruby/wiki/Plaid::Institution)
 
-## [Contribution]()
+## [Contribution](https://github.com/plaid/plaid-ruby/wiki/Contribute!)
 
 We highly encourage helping out with the gem. Either adding more tests, building new helper classes, fixing bugs,
 or anything to increase overall quality.
