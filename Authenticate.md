@@ -10,7 +10,9 @@ Use 'auth' for Plaid Auth (see: https://plaid.com/docs/#auth for more informatio
 
 Use 'connect' for Plaid Connect (see: https://plaid.com/docs/#connect).
 
-When a user is successfully authenticated you will receive a user object with fields based on the API Access Level requested. See [Plaid.com/docs/#mfa-auth](https://plaid.com/docs/#mfa-auth) for more information.
+When a user is successfully authenticated you will receive a user object with fields based on the API Access Level requested. Always check the parameter Plaid::User.api_res for more info about the api call.
+
+See [Plaid.com/docs/#mfa-auth](https://plaid.com/docs/#mfa-auth) for more information.
 
 ## Multi Factor Authentication
 
