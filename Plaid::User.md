@@ -1,0 +1,38 @@
+# User Methods & Vars
+
+## Vars
+
+User.accounts | Array
+
+An array of account objects belonging to this user
+___
+
+User.transactions | Array
+
+An array of transaction objects belonging to this user
+___
+
+User.permissions | Array
+
+An array of the api permissions currently granted to this user
+___
+
+User.access_token | String
+
+The access token used for back-end communication & identification with the Plaid API.
+
+## Methods
+
+User.upgrade
+
+Upgrades the user to all access for the Plaid API.
+___
+
+User.get_connect
+
+Returns the transactions and accounts for a user using the connect API into the User Object. See https://plaid.com/docs/#retrieve-transactions.
+___
+
+User.get_auth
+
+Returns the accounts and account numbers from the auth API into the User Object. See https://plaid.com/docs/#retrieve-data.
