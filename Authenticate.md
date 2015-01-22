@@ -1,4 +1,4 @@
-# Basic Authentication
+## Basic Authentication
 
 The authentication flow is used to give you access to the Plaid API for one instance of a user.
 
