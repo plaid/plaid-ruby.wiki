@@ -25,9 +25,8 @@ Last stable version: 0.1.6
 
 1. [Install](https://github.com/plaid/plaid-ruby/wiki/Instillation)
 
-2. Configure
+2. [Configure](https://github.com/plaid/plaid-ruby/wiki/Configure)
 
 3. Authenticate
-
 
 
