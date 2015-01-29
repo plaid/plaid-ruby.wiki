@@ -14,6 +14,8 @@ Contribution rules:
 
 - Create your feature branch (`git checkout -b feature/my-new-feature`) 
 
+*OR*
+
 - Create your new hot-fix branch (`git checkout -b hot-fix/my-new-hotfix`)
 
 - Commit your changes
