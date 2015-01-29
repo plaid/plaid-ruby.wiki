@@ -10,18 +10,16 @@ The rules for contributing are simple:
 
 Contribution rules:
 
-1. Fork it ( https://github.com/plaid/plaid-ruby/fork )
+- Fork it ( https://github.com/plaid/plaid-ruby/fork )
 
-2. Create your feature branch (`git checkout -b feature/my-new-feature`) 
+- Create your feature branch (`git checkout -b feature/my-new-feature`) 
 
-*OR*
+- Create your new hot-fix branch (`git checkout -b hot-fix/my-new-hotfix`)
 
-2. Create your new hot-fix branch (`git checkout -b hot-fix/my-new-hotfix`)
+- Commit your changes
 
-3. Commit your changes
+- Push to the branch (`git push origin feature/my-new-feature`)
 
-4. Push to the branch (`git push origin feature/my-new-feature`)
+- Create a new Pull Request
 
-5. Create a new Pull Request
-
-6. Wait for review and merge or notes to get merge accepted
+- Wait for review and merge or notes to get merge accepted
