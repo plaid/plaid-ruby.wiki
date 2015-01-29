@@ -12,7 +12,9 @@ Contribution rules:
 
 1. Fork it ( https://github.com/plaid/plaid-ruby/fork )
 
-2. Create your feature branch (`git checkout -b feature/my-new-feature`) *OR*
+2. Create your feature branch (`git checkout -b feature/my-new-feature`) 
+
+*OR*
 
 2. Create your new hot-fix branch (`git checkout -b hot-fix/my-new-hotfix`)
 
