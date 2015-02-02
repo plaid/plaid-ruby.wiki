@@ -1,10 +1,11 @@
 ## Basic Authentication
 
-The authentication flow is used to give you access to the Plaid API for one instance of a user.
+The authentication flow is used to give you access to the Plaid API for one instance of a user. It is referred to as AddUser in both levels of API access and has been abstracted as one flow for the purposes of this library. 
 
 ```ruby
-  user = Plaid.auth([api-access-level],[username],[password],[type])
+  user = Plaid.add_user([api-access-level],[username],[password],[type],[optional extra parameters])
 ```
+The last parameter is optional and used for certain institutions that require extra information passed in the initial authentication (ex: USAA requires a Pin to be passed in addition to a username and password).  
 
 Use 'auth' for Plaid Auth (see: https://plaid.com/docs/#auth for more information).
 
