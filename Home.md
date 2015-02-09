@@ -10,6 +10,11 @@ This library makes it simple to integrate Plaid into your application with the R
 
 Latest version: 1.2.1
 
+-- Notes
+
+- Fix duplicate accounts and transactions
+- Add balance endpoint
+
 _____
 
 Current stable version: 1.1.2
