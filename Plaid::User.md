@@ -44,3 +44,7 @@ ___
 User.get_info 
 
 Returns the information for a user from the info API into the User.info var. 
+
+User.info:
+
+Hash containing user information gathered from get_info or initial add_user call.
