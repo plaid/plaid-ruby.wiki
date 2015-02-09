@@ -8,11 +8,11 @@ This library makes it simple to integrate Plaid into your application with the R
 
 ## Version 
 
-Latest version: 1.2.0
+Latest version: 1.2.1
 
 _____
 
-Current stable version: 1.1.1
+Current stable version: 1.1.2
 
 ___
 
