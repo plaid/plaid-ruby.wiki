@@ -23,9 +23,9 @@ The access token used for back-end communication & identification with the Plaid
 
 ## Methods
 
-User.upgrade
+User.upgrade(api_level)
 
-Upgrades the user to all access for the Plaid API.
+Upgrades the user to all access for the Plaid API. Use 'info', 'connect', or 'auth' to upgrade to the api-level needed.
 ___
 
 User.get_connect
