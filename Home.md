@@ -8,15 +8,11 @@ This library makes it simple to integrate Plaid into your application with the R
 
 ## Version 
 
-Current stable version: 1.0.0
+Latest version: 1.2.0
 
-Notes: 
-+ Complete rewrite from 0.1.6
-+ Object oriented returns
-+ More in depth test coverage
-+ Removal of all 3'rd party libraries except rSpec
-+Wiki Addition
-+Read me re-write 
+_____
+
+Current stable version: 1.1.1
 
 ___
 
