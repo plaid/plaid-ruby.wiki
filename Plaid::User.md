@@ -39,7 +39,7 @@ Returns the accounts and account numbers from the auth API into the User Object.
 
 ___
 
-## Version >= 1.2
+### Version >= 1.2
 
 User.get_info 
 
