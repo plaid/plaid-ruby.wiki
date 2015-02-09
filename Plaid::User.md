@@ -36,3 +36,11 @@ ___
 User.get_auth
 
 Returns the accounts and account numbers from the auth API into the User Object. See https://plaid.com/docs/#retrieve-data.
+
+___
+
+## Version >= 1.2
+
+User.get_info 
+
+Returns the information for a user from the info API into the User.info var. 
