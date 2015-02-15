@@ -36,3 +36,35 @@ You should then call the _mfa_authentication_ instance method.
 ```
 
 After running this method with the user credentials either an exception will be raised if the wrong password is entered, or **#User.api_res** will be updated with either 'Request further authentication' for more rounds of MFA, or 'success' and the user object will be loaded with the proper methods and parameters.
+
+### Code Based MFA
+
+To request code based multi-factor authentication pass **{list:true}** as an option into the initial authentication call. 
+
+```ruby
+  user = Plaid.add_user('connect','plaid_selections', 'plaid_good','citi',{list: true})
+```
+
+This will return a hash containing MFA selections on success. 
+
+```ruby
+  puts user.pending_mfa_questions
+  {"type"=>"list", "mfa"=>[{"mask"=>"xxx-xxx-5309", "type"=>"phone"}, {"mask"=>"t..t@plaid.com", "type"=>"email"}], "access_token"=>"test"}
+```
+
+Select the method using User#select_mfa_method(method,type)
+
+```ruby
+  user.select_mfa_method({mask:'xxx-xxx-5309'},'chase')
+```
+
+Finally, authenticate the user using User#mfa_authentication(answer,type)
+
+```ruby
+  user.mfa_authentication(1234,'chase')
+```
+
+This will return the user object filled with the new accounts. 
+
+See https://plaid.com/docs/#mfa-authentication for more information. 
+
