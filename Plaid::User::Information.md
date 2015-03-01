@@ -1,4 +1,4 @@
-*There is no public documentation available for these features yet, use at your own discretion*
+**There is no public documentation available for these features yet, use at your own discretion**
 
 The library returns one information object belonging to the authenticated user. Below is the documentation outlining this object.
 
