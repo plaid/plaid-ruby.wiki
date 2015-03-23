@@ -17,11 +17,11 @@ Latest version: 1.2.2
 
 _____
 
-Current stable version: 1.2.2
+Current stable version: 1.4.0
 
 ___
 
-Last stable version: 1.1.2
+Last stable version: 1.3.1
 
 ## Usage Flow 
 
