@@ -28,11 +28,11 @@ You should then call the _mfa_authentication_ instance method.
 ```ruby
     Definition: 
       
-       Plaid::User.mfa_authentication([mfa-response],[institution-code])
+       Plaid::User.mfa_authentication([mfa-response])
     
     Example)
        
-       mfa_user.mfa_authentication('tomato','bofa')
+       mfa_user.mfa_authentication('tomato')
 ```
 
 After running this method with the user credentials either an exception will be raised if the wrong password is entered, or **#User.api_res** will be updated with either 'Request further authentication' for more rounds of MFA, or 'success' and the user object will be loaded with the proper methods and parameters.
@@ -55,13 +55,13 @@ This will return a hash containing MFA selections on success.
 Select the method using User#select_mfa_method(method,type)
 
 ```ruby
-  user.select_mfa_method({mask:'xxx-xxx-5309'},'chase')
+  user.select_mfa_method({mask:'xxx-xxx-5309'})
 ```
 
-Finally, authenticate the user using User#mfa_authentication(answer,type)
+Finally, authenticate the user using User#mfa_authentication(answer)
 
 ```ruby
-  user.mfa_authentication(1234,'chase')
+  user.mfa_authentication(1234)
 ```
 
 This will return the user object filled with the new accounts. 
