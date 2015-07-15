@@ -6,23 +6,6 @@ The official Ruby bindings for the Plaid API.
 
 This library makes it simple to integrate Plaid into your application with the Ruby language. Please see the full documentation at [Plaid.com](https://plaid.com/docs/) for more details.
 
-## Version 
-
-Latest version: 1.2.2
-
--- Release Notes
-
-- Fix duplicate accounts and transactions
-- Add balance endpoint
-
-_____
-
-Current stable version: 1.4.0
-
-___
-
-Last stable version: 1.3.1
-
 ## Usage Flow 
 
 1. [Install](https://github.com/plaid/plaid-ruby/wiki/Instillation)
