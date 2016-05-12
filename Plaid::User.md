@@ -30,12 +30,12 @@ ___
 
 User.get_connect
 
-Returns the transactions and accounts for a user using the connect API into the User Object. See https://plaid.com/docs/#retrieve-transactions.
+Returns the transactions and accounts for a user using the connect API into the User Object. See https://plaid.com/docs/api/#retrieve-transactions.
 ___
 
 User.get_auth
 
-Returns the accounts and account numbers from the auth API into the User Object. See https://plaid.com/docs/#retrieve-data.
+Returns the accounts and account numbers from the auth API into the User Object. See https://plaid.com/docs/api/#retrieve-data.
 
 ___
 
