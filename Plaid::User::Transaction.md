@@ -10,6 +10,11 @@ User::Transaction.account | String
 The account ID to which this transaction belongs
 ___
 
+User::Transaction.date | Date
+
+The date of this transaction
+___
+
 User::Transaction.amount | String
 
 The amount this transaction was worth
