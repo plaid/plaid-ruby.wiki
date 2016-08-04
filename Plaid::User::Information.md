@@ -7,7 +7,7 @@ User::Info.names | Array
 An array of names the user's accounts contain
 ___
 
-User::Info.names | Array
+User::Info.emails | Array
 
 An array of emails the user's accounts contain
 ___
