@@ -8,7 +8,7 @@ This library makes it simple to integrate Plaid into your application with the R
 
 ## Usage Flow 
 
-1. [Install](https://github.com/plaid/plaid-ruby/wiki/Instillation)
+1. [Install](https://github.com/plaid/plaid-ruby/wiki/Install)
 
 2. [Configure](https://github.com/plaid/plaid-ruby/wiki/Configure)
 
